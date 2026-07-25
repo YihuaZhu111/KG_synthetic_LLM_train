@@ -1,0 +1,17 @@
+{
+  "test_files": [
+    "data/synthetic_data_forward_20000+500x10_20260106_015346/qa_completion_people_500x_template_10.txt",
+    "data/synthetic_data_forward_20000+500x10_20260106_015346/qa_completion_people_forward_500x_template_10.txt"
+  ],
+  "parameters": {
+    "num_questions": 3000,
+    "max_new_tokens": 500,
+    "temperature": 0.8,
+    "top_k": 100,
+    "init_from": "resume",
+    "out_dir": "out_ft",
+    "device": "cuda",
+    "dtype": "bfloat16"
+  }
+}
+

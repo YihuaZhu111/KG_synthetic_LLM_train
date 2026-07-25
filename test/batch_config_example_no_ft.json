@@ -1,0 +1,16 @@
+{
+  "test_files": [
+    "data/synthetic_data_forward_20000+500x10_20260106_015346/qa_in_context_inversion_300.txt",
+    "data/synthetic_data_forward_20000+500x10_20260106_015346/qa_in_context_symmetry_300.txt"
+  ],
+  "parameters": {
+    "num_questions": 3000,
+    "max_new_tokens": 500,
+    "temperature": 0.8,
+    "top_k": 100,
+    "init_from": "resume",
+    "out_dir": "out",
+    "device": "cuda",
+    "dtype": "bfloat16"
+  }
+}
